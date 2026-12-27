@@ -1,5 +1,8 @@
 # وكالة الطاقة الدولية — إحصاءات الطاقة | IEA energy statistics: Egypt and the world
 
+**أسئلة يجيبها:** هل انخفضت كثافة الطاقة في مصر؟ وأي الوقود يحمل العبء الأكبر؟
+**Questions it answers:** Did Egypt's energy intensity fall, and which fuel carries the largest share?
+
 > **البيانات غير مضمّنة في هذا المستودع** — ترخيص المصدر لا يسمح بإعادة توزيع البيانات. الكود وسكربتات البناء والتحليلات موجودة كاملة، وطريقة تنزيل البيانات من المصدر مشروحة في قسم تحديث البيانات أدناه.
 > **The data is not included in this repository** — the source licence does not permit redistribution. The code, build scripts and analyses are complete; how to fetch the data yourself is described in the data-refresh section below.
 
@@ -144,3 +147,17 @@ See the Arabic file list above; `CODE-GUIDE.md` explains the code part by part i
 - Opens in any current Chrome, Edge or Firefox. Nothing to install.
 - Numbers are always Western digits (1234.5) in both languages so they paste into Excel correctly.
 - The CSV download is UTF-8 with a BOM so Arabic opens correctly in Excel.
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+```
+
+البيانات غير مضمّنة هنا، فالسكربت يتأكد من بايثون ويترجم سكربتات البناء ويطبع أمر البناء `python3 build/build.py` بعد تنزيل البيانات من المصدر.
+
+```bash
+bash run.sh
+```
+
+The data is not included, so the script checks python3, compiles the build scripts and prints the build command `python3 build/build.py` to run after fetching the data from the source.
